@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - ProjectAss</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Support</h1>
+            <a href="index.html" class="back-link">← Back to Home</a>
+            <a href="support-zh.html" class="back-link">中文</a>
+        </div>
+    </header>
+
+    <section class="compliance">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>If you have a question, found a bug, or have a suggestion, please email
+               <a href="mailto:michael.wangjin2012@gmail.com">michael.wangjin2012@gmail.com</a>.
+               We read every message, though a reply may take a few days.</p>
+            <p>It helps if you include your device model, iOS version, and what you were doing when the problem occurred.</p>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Where is my data stored?</h3>
+                    <p>Projects, events, conversations, reports, to-dos and photos are stored locally on your device. They are not uploaded to our servers and are not synced to the cloud. Sensitive data is encrypted with AES-256-GCM. Deleting the app removes all local data, which cannot be recovered — we recommend backing up important reports periodically with the share/export feature.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Is the app free? Do I need an account?</h3>
+                    <p>ProjectAss is free to download and use. No account or sign-up is required, and there are no in-app purchases or ads.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Can I use it without an LLM API key?</h3>
+                    <p>Yes. The app includes built-in on-device NLP, so creating projects, voice/text capture, automatic classification and routing, report generation and to-do reminders all work without any API configured. An LLM service is only needed if you want smarter chat replies and text refinement.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>How do I configure an LLM service?</h3>
+                    <p>In Settings, choose a provider or enter the endpoint, API key and model name of a service compatible with the OpenAI or Anthropic API, then tap "Test Connection" and save. Compatible services include DeepSeek, Ollama and others. Your API key is stored only on your device; any usage fees are charged by your provider under its own pricing.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Speech recognition is inaccurate. What can I do?</h3>
+                    <p>Speech recognition is handled by the system Speech framework. Speak close to the microphone in a quiet environment and make sure microphone and speech recognition permissions are granted (System Settings → ProjectAss). You can edit the recognized text before sending, and the app also tries to punctuate and refine it automatically.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>I'm not getting daily to-do reminders</h3>
+                    <p>Make sure notifications are allowed in System Settings → ProjectAss → Notifications, and send a test notification from the app's Settings to verify. Reminders are scheduled by a system background task; if background refresh is restricted or Low Power Mode is on, delivery may be delayed.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Generated reports are inaccurate</h3>
+                    <p>Reports are summarized automatically from your project conversations and events. AI-generated content is for reference only — please review it before sharing or using it. You can edit or delete events in the project detail view to make reports more accurate.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Which permissions does the app request?</h3>
+                    <p>Microphone, speech recognition, camera/photo library and notifications are requested only when you use the corresponding feature. Network access is used only for LLM or MCP services you configure yourself. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ProjectAss. All rights reserved.</p>
+            <p><a href="index.html">Home</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a> | <a href="support-zh.html">中文</a></p>
+        </div>
+    </footer>
+</body>
+</html>
